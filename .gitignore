@@ -1,0 +1,37 @@
+# Build folders
+build/
+cmake-build-*/
+out/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+Testing/
+.cmake/
+cmake_install.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Executables and libraries
+*.exe
+*.dll
+*.a
+*.o
+*.obj
+*.lib
+*.pdb
+
+# Generated indexes and checkpoints
+.autils/
+*.checkpoint.json
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
